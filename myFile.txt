@@ -1,0 +1,100 @@
+Question 1: Basic Structure of an HTML Document : 
+
+- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Page</title>
+  </head>
+  <body>
+    <h1>Hello, World!</h1>
+  </body>
+</html>
+
+<!DOCTYPE html> — Tells the browser this is an HTML5 document.
+<html> — Root element that wraps all page content.
+<head> — Contains metadata (not visible on page): charset, title, CSS links, etc.
+<meta charset="UTF-8"> — Sets character encoding so special characters display correctly.
+<title> — Sets the browser tab/window title.
+<body> — Everything the user sees goes inside here.
+
+
+--------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------
+Question 2: The CSS Box Model : 
+
+- Every HTML element is treated as a rectangular box made of four layers (from inside to outside):
+
+Content — The actual text or image.
+Padding — Space between the content and the border (inside the element).
+Border — A visible line surrounding the padding.
+Margin — Space outside the border, separating this element from others.
+Example:
+
+div {
+  width: 200px;        /* content width */
+  padding: 10px;       /* inner space */
+  border: 2px solid black;
+  margin: 20px;        /* outer space */
+}
+Total space on screen = margin + border + padding + content.
+
+
+--------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------
+Question 3: Linking an External CSS File : 
+
+- Place this <link> tag inside the <head> of your HTML:
+
+<head>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+rel="stylesheet" — Tells the browser this is a CSS file.
+href="styles.css" — The path to your CSS file (same folder in this example).
+
+
+--------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------
+Question 4: Simple Webpage Layout (HTML + CSS) : 
+
+- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    header {
+      background-color: #4a90d9;
+      color: white;
+      padding: 20px;
+    }
+    p {
+      margin: 20px auto;
+      max-width: 500px;
+    }
+    button {
+      padding: 10px 24px;
+      background-color: #4a90d9;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #357abd;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Page</h1>
+  </header>
+  <p>This is a simple paragraph explaining what this page is about.</p>
+  <button>Click Me</button>
+</body>
+</html>
